@@ -1,0 +1,72 @@
+
+.azul {
+    color: blue;
+}
+
+#amarillo {
+    background-color: yellow;
+}
+
+.tarjeta {
+    width: 300px;
+    border: 2px solid #ccc;
+    padding: 15px;
+    margin: 20px;
+}
+
+form {
+    width: 300px;
+    margin: 20px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    box-sizing: border-box;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #2e8b57;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #246b45;
+}
+
+.barra-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.barra-nav li a {
+    text-decoration: none;
+    color: #333;
+    padding: 10px 15px;
+    display: block;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #ccc;
+}
